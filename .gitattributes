@@ -1,0 +1,5 @@
+# The APCTT participant kits are verified against MANIFEST.sha256, which was
+# computed over LF files. Check them out with LF on every OS so
+# core.autocrlf on Windows can't break those hashes.
+apctt-participant-kit-0.5.0-cpu/** text=auto eol=lf
+apctt-participant-kit-0.5.0-cuda/** text=auto eol=lf
