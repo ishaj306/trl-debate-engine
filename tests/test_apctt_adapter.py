@@ -1222,7 +1222,7 @@ def test_scenario_z4_public_usgs_sdg_smoke_cases(tmp_path: Path):
             page_count = len(PdfReader(str(pdf_path), strict=False).pages)
         else:
             pdf_path = tmp_path / f"{cid}.pdf"
-            write_multi_page_pdf(
+            make_pdf_file(
                 pdf_path,
                 [
                     f"{doc_meta.get('title', cid)}\n"
